@@ -1,0 +1,27 @@
+table{
+    text-align: center;
+    width: 60%;
+    border: 1px solid #ffcff3;
+    border-collapse: collapse;
+    font-size: 16px;
+    background:#db93c9;
+        border-radius: 10px;
+    font-family: cursive;
+    
+}
+tr:hover{
+    background-color: rgb(241, 189, 235);
+    color:rgb(156, 74, 74);
+}
+footer:hover{
+    background-color:#ff9d9d
+}
+th,td{
+    padding:12px 20px;
+    text-align: center;
+}
+th{
+    background-color: #ffb4e0;
+    color: #92400e;
+    font-weight: bold;
+}
